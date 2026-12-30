@@ -1,5 +1,5 @@
 {% set name = "large-image" %}
-{% set version = "1.37.0" %}
+{% set version = "1.37.1" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name.replace('-', '_') }}-{{ version }}.tar.gz
-  sha256: fdefe01db1481e0ca8423697e50a9a7bd2389106ba89be55abac6e0b5300526f
+  sha256: 6693ba0427266c80fdb92f87d9eb0ce184366b89b326b86baa3992911ac3a1f7
 
 build:
   number: 0
